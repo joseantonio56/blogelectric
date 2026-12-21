@@ -1,0 +1,608 @@
+
+<!-- ================================================= -->
+<!-- PROYECTOS ELÉCTRICOS -->
+<!-- ================================================= -->
+
+<section class="py-5 electrical-projects">
+    <div class="text-center mb-5">
+  <h2 class="display-5 fw-bold text-primary text-center mb-5">
+    Proyectos e instalaciones eléctricas
+  </h2>
+  
+  <p class="lead text-muted">
+    Experiencia, instalaciones y soluciones técnicas.
+  </p>
+</div>
+<hr class="mb-5"/>
+    <div class="container">
+
+        <!-- CABECERA -->
+
+        <div class="section-title text-center mb-5">
+
+            <h2 class="fw-bold">
+                <i class="bi bi-lightning-charge-fill me-2 text-primary text-center mb-5"></i>
+                Proyectos eléctricos
+            </h2>
+
+            <p class="text-muted">
+                Trabajos e instalaciones realizados a lo largo de mi
+                experiencia profesional como electricista.
+            </p>
+
+        </div>
+
+        <hr class="mb-5"/>
+        <!-- TARJETAS DE PROYECTOS -->
+
+        <div class="row g-4">
+
+            <!-- REHABILITACIÓN -->
+
+            <div class="col-md-6">
+
+                <article class="project-card h-100">
+
+                    <div class="project-icon">
+                        <i class="bi bi-building"></i>
+                    </div>
+
+                    <h3 class="h4 fw-bold">
+                        Rehabilitación de edificios
+                    </h3>
+
+                    <p>
+                        Trabajos de rehabilitación y ejecución de
+                        instalaciones eléctricas en edificios. Como
+                        centralización de contadores y puesta de nuevas
+                        líneas individuales para cada vivienda.
+                        C.G.P. también nueva.
+                    </p>
+
+                    <div class="mt-auto">
+
+                        <button type="button"
+                            class="btn btn-outline-primary"
+                            (click)="mostrarProyectoRehabilitacion()">
+
+                            <i class="bi"
+                                [class.bi-arrow-right]="!mostrarRehabilitacion"
+                                [class.bi-arrow-up]="mostrarRehabilitacion">
+                            </i>
+
+                            {{ mostrarRehabilitacion ? 'Cerrar proyecto' : 'Ver proyecto' }}
+
+                        </button>
+
+                    </div>
+
+                </article>
+
+            </div>
+
+
+            <!-- MEGAFONÍA -->
+
+            <div class="col-md-6">
+
+                <article class="project-card h-100">
+
+                    <div class="project-icon">
+                        <i class="bi bi-megaphone"></i>
+                    </div>
+
+                    <h3 class="h4 fw-bold text-center">
+                        Instalación de megafonía en estación de autobuses en aeropuerto de Málaga
+                    </h3>
+
+                    <p>
+                        Instalación de sistemas de megafonía utilizando
+                        canalización mediante tubos de acero galvanizado
+                        en caliente.
+                    </p>
+
+                    <div class="mt-auto">
+
+                        <button type="button"
+                            class="btn btn-outline-primary"
+                            (click)="mostrarProyectoMegafonia()">
+
+                            <i class="bi"
+                                [class.bi-arrow-right]="!mostrarMegafonia"
+                                [class.bi-arrow-up]="mostrarMegafonia">
+                            </i>
+
+                            {{ mostrarMegafonia ? 'Cerrar proyecto' : 'Ver proyecto' }}
+
+                        </button>
+
+                    </div>
+
+                </article>
+
+            </div>
+
+        </div>
+
+
+        <!-- ================================================= -->
+        <!-- MODAL REHABILITACIÓN DE EDIFICIOS -->
+        <!-- ================================================= -->
+
+        <div *ngIf="mostrarRehabilitacion"
+            class="modal fade show d-block"
+            tabindex="-1"
+            role="dialog"
+            aria-modal="true">
+
+            <div class="modal-dialog modal-lg modal-dialog-centered">
+
+                <div class="modal-content">
+
+                    <!-- CABECERA -->
+
+                    <div class="modal-header">
+
+                        <h5 class="modal-title fw-bold">
+                            <i class="bi bi-building text-primary me-2"></i>
+                            Rehabilitación de edificios
+                        </h5>
+
+                    </div>
+
+
+                    <!-- CUERPO -->
+
+                    <div class="modal-body">
+
+                        <!-- CENTRALIZACIÓN DE CONTADORES -->
+
+                        <div class="mb-5">
+
+                            <div class="text-center mb-4">
+
+                                <h4 class="fw-bold">
+                                    <i class="bi bi-speedometer2 text-primary me-2"></i>
+                                    Centralización de contadores
+                                </h4>
+
+                                <p class="text-muted">
+                                    Renovación y organización de la centralización de contadores
+                                    eléctricos del edificio.
+                                </p>
+
+                            </div>
+
+                            <div class="mb-4">
+
+                                <img src="img/centralizacion_contadores.jpg"
+                                    alt="Centralización de contadores eléctricos"
+                                    title="Centralización de contadores"
+                                    class="img-fluid rounded shadow-sm w-100"
+                                    style="max-height: 500px; object-fit: cover;">
+
+                            </div>
+
+                            <p>
+                                Uno de los trabajos realizados consiste en la
+                                <strong>centralización de contadores</strong>, realizando una
+                                nueva distribución y organización de los equipos de medida
+                                del edificio.
+                            </p>
+
+                            <p>
+                                La instalación permite organizar los diferentes contadores
+                                correspondientes a las viviendas y facilitar su mantenimiento
+                                y lectura.
+                            </p>
+
+                        </div>
+
+
+                        <!-- CUADRO ELÉCTRICO -->
+
+                        <div class="mb-5 border-top pt-5">
+
+                            <div class="text-center mb-4">
+
+                                <h4 class="fw-bold">
+                                    <i class="bi bi-lightning-charge text-primary me-2"></i>
+                                    Cuadro eléctrico de zonas comunes
+                                </h4>
+
+                                <p class="text-muted">
+                                    Renovación y adaptación del cuadro eléctrico de las
+                                    zonas comunes del edificio.
+                                </p>
+
+                            </div>
+
+                            <div class="mb-4">
+
+                                <img src="img/cuadro_electrico.jpg"
+                                    alt="Cuadro eléctrico de zonas comunes"
+                                    title="Cuadro eléctrico de zonas comunes"
+                                    class="img-fluid rounded shadow-sm w-100">
+
+                            </div>
+
+                            <p>
+                                También se realiza la instalación y renovación de los
+                                <strong>cuadros eléctricos de las zonas comunes</strong>,
+                                adaptando la instalación a las necesidades del edificio.
+                            </p>
+
+                            <p>
+                                El cableado se realiza de forma ordenada y todos los conductores
+                                llevan sus correspondientes <strong>punteras</strong>, buscando
+                                una instalación limpia, segura y correctamente terminada.
+                            </p>
+
+                        </div>
+
+
+                        <!-- DESCRIPCIÓN GENERAL -->
+
+                        <div class="mb-4">
+
+                            <h5 class="fw-bold mb-3">
+                                <i class="bi bi-info-circle text-primary me-2"></i>
+                                Descripción del trabajo
+                            </h5>
+
+                            <p>
+                                Trabajos de rehabilitación y renovación de las
+                                instalaciones eléctricas de edificios, adaptando
+                                las instalaciones existentes a las nuevas
+                                necesidades del inmueble.
+                            </p>
+
+                            <p>
+                                Todo el cableado cumple la normativa y lleva también sus
+                                correspondientes punteras para conseguir una instalación
+                                correctamente terminada.
+                            </p>
+
+                            <p>
+                                También se ejecutan las
+                                <strong>líneas individuales de cada vivienda</strong>,
+                                instalando nuevas canalizaciones y conductores
+                                desde la centralización hasta cada piso.
+                            </p>
+
+                            <p>
+                                Dentro de la rehabilitación también se realiza la
+                                instalación de una nueva
+                                <strong>C.G.P. (Caja General de Protección)</strong>,
+                                adaptando la instalación a las condiciones requeridas.
+                            </p>
+
+                        </div>
+
+
+                        <!-- TRABAJOS REALIZADOS -->
+
+                        <div class="mb-4">
+
+                            <h5 class="fw-bold mb-3">
+                                <i class="bi bi-tools text-primary me-2"></i>
+                                Trabajos realizados
+                            </h5>
+
+                            <div class="row g-3">
+
+                                <div class="col-md-6">
+
+                                    <div class="border rounded p-3 h-100">
+
+                                        <i class="bi bi-speedometer2 text-primary me-2"></i>
+
+                                        <strong>
+                                            Centralización de contadores
+                                        </strong>
+
+                                        <p class="text-muted small mb-0 mt-2">
+                                            Organización y renovación de los equipos
+                                            de medida del edificio.
+                                        </p>
+
+                                    </div>
+
+                                </div>
+
+
+                                <div class="col-md-6">
+
+                                    <div class="border rounded p-3 h-100">
+
+                                        <i class="bi bi-diagram-3 text-primary me-2"></i>
+
+                                        <strong>
+                                            Líneas individuales
+                                        </strong>
+
+                                        <p class="text-muted small mb-0 mt-2">
+                                            Nuevas líneas eléctricas para las
+                                            diferentes viviendas.
+                                        </p>
+
+                                    </div>
+
+                                </div>
+
+
+                                <div class="col-md-6">
+
+                                    <div class="border rounded p-3 h-100">
+
+                                        <i class="bi bi-shield-check text-primary me-2"></i>
+
+                                        <strong>
+                                            C.G.P.
+                                        </strong>
+
+                                        <p class="text-muted small mb-0 mt-2">
+                                            Instalación de nueva Caja General
+                                            de Protección.
+                                        </p>
+
+                                    </div>
+
+                                </div>
+
+
+                                <div class="col-md-6">
+
+                                    <div class="border rounded p-3 h-100">
+
+                                        <i class="bi bi-lightning-charge text-primary me-2"></i>
+
+                                        <strong>
+                                            Instalación eléctrica
+                                        </strong>
+
+                                        <p class="text-muted small mb-0 mt-2">
+                                            Renovación y adaptación de las
+                                            instalaciones eléctricas.
+                                        </p>
+
+                                    </div>
+
+                                </div>
+
+                            </div>
+
+                        </div>
+
+
+                        <!-- CARACTERÍSTICAS -->
+
+                        <div class="mt-4">
+
+                            <span class="badge bg-primary me-2 mb-2">
+                                Centralización de contadores
+                            </span>
+
+                            <span class="badge bg-secondary me-2 mb-2">
+                                Líneas individuales
+                            </span>
+
+                            <span class="badge bg-success me-2 mb-2">
+                                C.G.P.
+                            </span>
+
+                            <span class="badge bg-dark me-2 mb-2">
+                                Instalación eléctrica
+                            </span>
+
+                            <span class="badge bg-warning text-dark mb-2">
+                                Rehabilitación
+                            </span>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- PIE -->
+
+                    <div class="modal-footer">
+
+                        <button type="button"
+                            class="btn btn-outline-secondary"
+                            (click)="mostrarProyectoRehabilitacion()">
+
+                            <i class="bi bi-x-circle me-2"></i>
+                            Cerrar
+
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- ================================================= -->
+        <!-- MODAL INSTALACIÓN DE MEGAFONÍA -->
+        <!-- ================================================= -->
+
+        <div *ngIf="mostrarMegafonia"
+            class="modal fade show d-block"
+            tabindex="-1"
+            role="dialog"
+            aria-modal="true">
+
+            <div class="modal-dialog modal-lg modal-dialog-centered">
+
+                <div class="modal-content">
+
+                    <!-- CABECERA -->
+
+                    <div class="modal-header">
+
+                        <h5 class="modal-title fw-bold">
+                            <i class="bi bi-megaphone text-primary me-2"></i>
+                            Instalación de megafonía en aeropuerto de Málaga
+                        </h5>
+
+                    </div>
+
+
+                    <!-- CUERPO -->
+
+                    <div class="modal-body">
+
+                        <div class="text-center mb-4">
+
+                            <i class="bi bi-megaphone display-4 text-primary"></i>
+
+                            <h4 class="fw-bold mt-3">
+                                Instalación de sistemas de megafonía
+                            </h4>
+
+                        </div>
+
+
+                        <!-- IMAGEN MEGAFONÍA -->
+
+                        <div class="mb-4 text-center">
+
+                            <img src="img/megafonia.png"
+                                alt="Instalación de megafonía"
+                                title="Instalación de megafonía"
+                                class="img-fluid rounded shadow-sm w-100"
+                                style="max-height: 500px; object-fit: cover;">
+
+                        </div>
+
+
+                        <!-- EXPLICACIÓN -->
+
+                        <div class="mb-4">
+
+                            <h5 class="fw-bold mb-3">
+                                <i class="bi bi-info-circle text-primary me-2"></i>
+                                Descripción del trabajo
+                            </h5>
+
+                            <p>
+                                Instalación de sistemas de megafonía destinados
+                                a la distribución de sonido mediante una red de
+                                altavoces y cableado específico. Además, también
+                                se utilizan sensores de ruido para subir el
+                                volumen de los altavoces si el ruido de los motores
+                                de los autobuses es elevado, para que se puedan escuchar
+                                los mensajes de entradas y salidas de autobuses.
+
+                                La empresa subcontratada donde yo trabajaba era
+                                <strong>Ruybesa S.L.</strong>.
+                                La empresa principal encargada de las obras era
+                                <strong>Acciona, S.A.</strong>, y estaba supervisada por
+                                <strong>AENA S.A.</strong>.
+                            </p>
+
+                            <p>
+                                Para la instalación se utilizan
+                                <strong>
+                                    canalizaciones mediante tubos de acero
+                                    galvanizado en caliente
+                                </strong>,
+                                proporcionando una instalación resistente y adecuada
+                                para instalaciones técnicas.
+                            </p>
+
+                            <p>
+                                El trabajo incluye la instalación y distribución
+                                de las canalizaciones, el tendido del cableado
+                                y la conexión de los diferentes elementos del
+                                sistema de megafonía.
+                            </p>
+
+                        </div>
+
+
+                        <!-- CARACTERÍSTICAS -->
+
+                        <div class="mt-4">
+
+                            <span class="badge bg-primary me-2 mb-2">
+                                Megafonía
+                            </span>
+
+                            <span class="badge bg-secondary me-2 mb-2">
+                                Canalización
+                            </span>
+
+                            <span class="badge bg-dark me-2 mb-2">
+                                Acero galvanizado
+                            </span>
+
+                            <span class="badge bg-success mb-2">
+                                Instalación eléctrica
+                            </span>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- PIE -->
+
+                    <div class="modal-footer">
+
+                        <button type="button"
+                            class="btn btn-outline-secondary"
+                            (click)="mostrarProyectoMegafonia()">
+
+                            <i class="bi bi-x-circle me-2"></i>
+                            Cerrar
+
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- FONDO OSCURO DE LOS MODALES -->
+
+        <div *ngIf="mostrarRehabilitacion || mostrarMegafonia"
+            class="modal-backdrop fade show">
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ================================================= -->
+<!-- CIERRE -->
+<!-- ================================================= -->
+
+<section class="py-5 text-center">
+
+    <div class="container">
+
+        <i class="bi bi-tools display-5 text-primary"></i>
+
+        <h2 class="h3 fw-bold mt-3">
+            Experiencia que combina tecnología y oficio
+        </h2>
+
+        <p class="projects-intro mx-auto">
+            Desarrollo de software e instalaciones eléctricas forman
+            parte de un mismo recorrido profesional.
+        </p>
+
+    </div>
+
+</section>
+
